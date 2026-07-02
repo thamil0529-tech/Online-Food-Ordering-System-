@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Food Ordering System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🍴 Online Food Ordering System</h1>
+</header>
+
+<div class="container">
+
+    <h2>Food Menu</h2>
+
+    <div class="menu">
+
+        <div class="card">
+            <h3>Burger</h3>
+            <p>₹120</p>
+            <input type="checkbox" id="burger">
+            Quantity
+            <input type="number" id="burgerQty" min="1" value="1">
+        </div>
+
+        <div class="card">
+            <h3>Pizza</h3>
+            <p>₹250</p>
+            <input type="checkbox" id="pizza">
+            Quantity
+            <input type="number" id="pizzaQty" min="1" value="1">
+        </div>
+
+        <div class="card">
+            <h3>Sandwich</h3>
+            <p>₹90</p>
+            <input type="checkbox" id="sandwich">
+            Quantity
+            <input type="number" id="sandwichQty" min="1" value="1">
+        </div>
+
+        <div class="card">
+            <h3>Fries</h3>
+            <p>₹80</p>
+            <input type="checkbox" id="fries">
+            Quantity
+            <input type="number" id="friesQty" min="1" value="1">
+        </div>
+
+        <div class="card">
+            <h3>Juice</h3>
+            <p>₹60</p>
+            <input type="checkbox" id="juice">
+            Quantity
+            <input type="number" id="juiceQty" min="1" value="1">
+        </div>
+
+    </div>
+
+    <h2>Customer Details</h2>
+
+    <div class="form">
+        <input type="text" id="name" placeholder="Customer Name">
+
+        <input type="text" id="mobile" placeholder="Mobile Number">
+
+        <textarea id="address" placeholder="Address"></textarea>
+
+        <button onclick="placeOrder()">Place Order</button>
+    </div>
+
+    <div id="summary"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
